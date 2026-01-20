@@ -14,7 +14,9 @@ public class RestTemplateClient {
 //        this.restTemplate = restTemplate;
 //    }
 
-    private static final String PRODUCER_URL="http://localhost:8081";
+//    private static final String PRODUCER_URL="http://localhost:8081";
+
+    private static final String PRODUCER_URL="http://producer";
 
     public String getInstanceInfo(){
         return restTemplate.getForObject(PRODUCER_URL+"/instance-info", String.class);
